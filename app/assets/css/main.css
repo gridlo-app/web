@@ -1,0 +1,27 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-image:
+    radial-gradient(700px 520px at 78% 8%, color-mix(in srgb, var(--pal-green-4) 16%, transparent), transparent 70%),
+    radial-gradient(500px 400px at 10% 30%, color-mix(in srgb, var(--pal-blue-4) 7%, transparent), transparent 70%);
+  background-repeat: no-repeat;
+}
+
+#download,
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-8px);
+  }
+}

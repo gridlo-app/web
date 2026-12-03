@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - every day is a tile",
+      "description": "gridlo.app shows the last 12 months of your life as GitHub-style heatmaps: code, workouts, steps, sleep and any habit you choose. For iPhone, iPad and Android."
+    },
+    "notFound": {
+      "title": "Page not found - gridlo.app",
+      "description": "This page does not exist."
+    },
+    "ogAlt": "gridlo.app: a year of coding as a GitHub-style heatmap"
+  },
+  "nav": {
+    "home": "Home",
+    "support": "Support",
+    "privacy": "Privacy",
+    "privacyPolicy": "Privacy policy",
+    "download": "Download",
+    "language": "Language",
+    "homeLink": "gridlo.app home"
+  },
+  "stores": {
+    "comingSoon": "Coming soon on iOS and Android",
+    "comingSoonIos": "Coming soon on iOS",
+    "comingSoonAndroid": "Coming soon on Android",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play"
+  },
+  "hero": {
+    "title1": "See your",
+    "title2": "consistency.",
+    "title3": "Every day",
+    "title4": "is a tile.",
+    "lead": "gridlo.app shows the last 12 months of your life as GitHub-style heatmaps - code, workouts, steps, sleep and any habit you choose. One tracker per tab, one tile per day.",
+    "screenAlt": "gridlo.app on a phone: the Coding tracker with November as a calendar of green tiles",
+    "longestStreak": "Longest streak",
+    "longestStreakValue": "41 days",
+    "stepsWeek": "Steps this week",
+    "stepsWeekValue": "7 / 7 goals"
+  },
+  "trackers": {
+    "title": "One app. Every streak.",
+    "lead": "Built-in trackers fill themselves from the services you already use. Add your own for everything else.",
+    "coding": { "name": "Coding", "text": "contributions from GitHub, GitLab and Bitbucket" },
+    "workouts": { "name": "Workouts", "text": "runs, rides and gym sessions from Apple Health and Health Connect" },
+    "steps": { "name": "Steps", "text": "a tile for every day you hit 10,000 steps" },
+    "sleep": { "name": "Sleep", "text": "nights with at least 7 hours" },
+    "reading": { "name": "Reading", "text": "any habit you log by hand, one tap a day" },
+    "water": { "name": "Water", "text": "your own trackers, your own units" }
+  },
+  "how": {
+    "title": "How it works",
+    "lead": "Three steps, no setup to speak of.",
+    "connect": { "title": "Connect", "text": "Sign in to GitHub, GitLab or Bitbucket and allow Apple Health or Health Connect. A year of history shows up right away." },
+    "track": { "title": "Track", "text": "Add your own habits - reading, water, no phone after 9 pm. One tap marks the day." },
+    "share": { "title": "Share", "text": "Turn any tracker into a clean card for LinkedIn, Instagram or Facebook - 12 months, 3 months or 30 days." }
+  },
+  "shared": {
+    "title": "Made to be shared",
+    "lead": "Post your year, your quarter or your last 30 days. The card follows your app’s theme and language.",
+    "cardAlt": "A gridlo.app share card: Coding, Dec 2025 - Nov 2026, 1,927 contributions, 264 active days, 16 days longest streak"
+  },
+  "private": {
+    "title": "Private by design",
+    "lead": "gridlo.app is a personal dashboard, not a social network.",
+    "account": { "title": "No account", "text": "No sign-up, no profile, no followers. Just you and your tiles." },
+    "phone": { "title": "On your phone", "text": "Your data is stored on the device. There is no gridlo.app server." },
+    "readOnly": { "title": "Read-only access", "text": "gridlo.app only reads your activity. It never posts, commits or changes anything." }
+  },
+  "cta": {
+    "title": "Start your first tile.",
+    "lead": "Free on iPhone, iPad and Android."
+  },
+  "legal": {
+    "lastUpdated": "Last updated: {date}"
+  },
+  "notFound": {
+    "title": "No such page",
+    "text": "The page you are looking for does not exist or has moved.",
+    "back": "Back to gridlo.app"
+  }
+}

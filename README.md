@@ -1,0 +1,41 @@
+# gridlo.app website
+
+Static site for [gridlo.app](https://gridlo.app): the landing page, `/privacy` and `/support`, in English (`/`) and
+Polish (`/pl`). Nuxt 4 + Nuxt UI, generated with `nuxt generate` and hosted on GitHub Pages.
+
+Colours, fonts, palettes, icons and the logo come from the [`gridlo-app/design`](https://github.com/gridlo-app/design)
+layer; this repo keeps no copies of them.
+
+## Develop
+
+```sh
+cp .env.example .env   # GRIDLO_DESIGN=../design to use the local layer checkout
+pnpm install
+pnpm dev               # http://localhost:3000
+pnpm lint
+pnpm typecheck
+pnpm i18n:check
+pnpm generate          # static site in .output/public
+```
+
+## Where things are
+
+| Path                     | What                                                                     |
+|--------------------------|--------------------------------------------------------------------------|
+| `app/app.config.ts`      | Store links: `stores.ios` / `stores.android`, `null` = "Coming soon"     |
+| `i18n/locales/`          | Landing page texts, EN and PL                                            |
+| `content/<locale>/*.md`  | Privacy policy and support pages; update `updated:` on every change      |
+| `app/utils/samples.ts`   | Fixed sample tiles of the tracker cards                                  |
+| `public/images/`         | Phone screen in the hero and the share card                              |
+| `public/og.png`, `og-pl.png` | Link preview images (1200×630)                                       |
+| `public/badges/`         | Official store badges: `app-store-<locale>.svg`, `google-play-<locale>.png` |
+
+Texts use a plain hyphen `-`, never `—` or `–` (CI checks `i18n/` and `content/`), and always say "gridlo.app".
+
+## Deploy
+
+A push to `main` runs `.github/workflows/deploy.yml`: lint, typecheck, translations, `nuxt generate` and GitHub Pages.
+The design layer is taken from `github:gridlo-app/design#main`. `public/CNAME` sets the gridlo.app domain and
+`public/.nojekyll` keeps Pages from skipping `_nuxt/`.
+
+Pages settings: Settings → Pages → Source: GitHub Actions, custom domain `gridlo.app`, Enforce HTTPS.

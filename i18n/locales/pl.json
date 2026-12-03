@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - każdy dzień to kafelek",
+      "description": "gridlo.app pokazuje ostatnie 12 miesięcy twojego życia jako heatmapy w stylu GitHuba: kod, treningi, kroki, sen i dowolne nawyki. Na iPhone'a, iPada i Androida."
+    },
+    "notFound": {
+      "title": "Nie ma takiej strony - gridlo.app",
+      "description": "Ta strona nie istnieje."
+    },
+    "ogAlt": "gridlo.app: rok programowania jako heatmapa w stylu GitHuba"
+  },
+  "nav": {
+    "home": "Start",
+    "support": "Pomoc",
+    "privacy": "Prywatność",
+    "privacyPolicy": "Polityka prywatności",
+    "download": "Pobierz",
+    "language": "Język",
+    "homeLink": "Strona główna gridlo.app"
+  },
+  "stores": {
+    "comingSoon": "Wkrótce na iOS i Androida",
+    "comingSoonIos": "Wkrótce na iOS",
+    "comingSoonAndroid": "Wkrótce na Androida",
+    "appStore": "Pobierz z App Store",
+    "googlePlay": "Pobierz z Google Play"
+  },
+  "hero": {
+    "title1": "Zobacz swoją",
+    "title2": "systematyczność.",
+    "title3": "Każdy dzień",
+    "title4": "to kafelek.",
+    "lead": "gridlo.app pokazuje ostatnie 12 miesięcy twojego życia jako heatmapy w stylu GitHuba - kod, treningi, kroki, sen i dowolne nawyki. Jeden tracker na zakładkę, jeden kafelek na dzień.",
+    "screenAlt": "gridlo.app na telefonie: tracker Programowanie z listopadem jako kalendarzem zielonych kafelków",
+    "longestStreak": "Najdłuższa seria",
+    "longestStreakValue": "41 dni",
+    "stepsWeek": "Kroki w tym tygodniu",
+    "stepsWeekValue": "7 / 7 celów"
+  },
+  "trackers": {
+    "title": "Jedna apka. Każda seria.",
+    "lead": "Wbudowane trackery wypełniają się same z usług, których już używasz. Resztę dodasz sam.",
+    "coding": { "name": "Programowanie", "text": "aktywności z GitHuba, GitLaba i Bitbucketa" },
+    "workouts": { "name": "Sport", "text": "bieganie, rower i siłownia z Apple Health i Health Connect" },
+    "steps": { "name": "Kroki", "text": "kafelek za każdy dzień z 10 000 kroków" },
+    "sleep": { "name": "Sen", "text": "noce z co najmniej 7 godzinami snu" },
+    "reading": { "name": "Czytanie", "text": "dowolny nawyk wpisywany ręcznie, jedno stuknięcie dziennie" },
+    "water": { "name": "Woda", "text": "własne trackery, własne jednostki" }
+  },
+  "how": {
+    "title": "Jak to działa",
+    "lead": "Trzy kroki, prawie bez konfiguracji.",
+    "connect": { "title": "Połącz", "text": "Zaloguj się do GitHuba, GitLaba lub Bitbucketa i zezwól na Apple Health albo Health Connect. Rok historii pojawi się od razu." },
+    "track": { "title": "Śledź", "text": "Dodaj własne nawyki - czytanie, wodę, bez telefonu po 21. Jedno stuknięcie zaznacza dzień." },
+    "share": { "title": "Udostępnij", "text": "Zamień dowolny tracker w czystą kartę na LinkedIna, Instagrama lub Facebooka - 12 miesięcy, 3 miesiące albo 30 dni." }
+  },
+  "shared": {
+    "title": "Stworzone do dzielenia się",
+    "lead": "Pokaż swój rok, kwartał albo ostatnie 30 dni. Karta ma motyw i język twojej apki.",
+    "cardAlt": "Karta gridlo.app do udostępnienia: Programowanie, gru 2025 - lis 2026, 1927 aktywności, 264 aktywne dni, najdłuższa seria 16 dni"
+  },
+  "private": {
+    "title": "Prywatność w standardzie",
+    "lead": "gridlo.app to osobisty pulpit, nie sieć społecznościowa.",
+    "account": { "title": "Bez konta", "text": "Bez rejestracji, profilu i obserwujących. Tylko ty i twoje kafelki." },
+    "phone": { "title": "Na twoim telefonie", "text": "Dane zostają na urządzeniu. gridlo.app nie ma serwera." },
+    "readOnly": { "title": "Tylko odczyt", "text": "gridlo.app tylko czyta twoją aktywność. Niczego nie publikuje, nie commituje i nie zmienia." }
+  },
+  "cta": {
+    "title": "Zacznij od pierwszego kafelka.",
+    "lead": "Za darmo na iPhone'a, iPada i Androida."
+  },
+  "legal": {
+    "lastUpdated": "Ostatnia aktualizacja: {date}"
+  },
+  "notFound": {
+    "title": "Nie ma takiej strony",
+    "text": "Strona, której szukasz, nie istnieje albo została przeniesiona.",
+    "back": "Wróć do gridlo.app"
+  }
+}
