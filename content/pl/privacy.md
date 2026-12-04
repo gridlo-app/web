@@ -9,7 +9,7 @@ updated: 2026-12-03
 
 ## Kim jesteśmy
 
-gridlo.app tworzy Radosław Zając, niezależny programista z Polski. Pytania o prywatność: [support@gridlo.app](mailto:support@gridlo.app).
+gridlo.app tworzy niezależny programista z Polski. Pytania o prywatność: [support@gridlo.app](mailto:support@gridlo.app).
 
 ## Co czyta apka
 

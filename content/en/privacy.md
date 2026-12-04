@@ -9,7 +9,7 @@ updated: 2026-12-03
 
 ## Who we are
 
-gridlo.app is made by Radosław Zając, an independent developer based in Poland. Questions about privacy: [support@gridlo.app](mailto:support@gridlo.app).
+gridlo.app is made by an independent developer based in Poland. Questions about privacy: [support@gridlo.app](mailto:support@gridlo.app).
 
 ## What the app reads
 
