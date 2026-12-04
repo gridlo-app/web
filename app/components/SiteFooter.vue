@@ -26,6 +26,12 @@ const localePath = useLocalePath()
         >
           {{ t('nav.support') }}
         </NuxtLink>
+        <NuxtLink
+          :to="localePath('/design')"
+          class="underline-offset-4 hover:text-fg hover:underline"
+        >
+          {{ t('nav.design') }}
+        </NuxtLink>
         <LangSwitch />
         <span>© 2026 gridlo.app</span>
       </div>

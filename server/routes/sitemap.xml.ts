@@ -1,5 +1,5 @@
 const SITE_URL = 'https://gridlo.app'
-const PAGES = ['/', '/privacy', '/support']
+const PAGES = ['/', '/privacy', '/support', '/design']
 const LOCALES = [
   { code: 'en', language: 'en-US', prefix: '' },
   { code: 'pl', language: 'pl-PL', prefix: '/pl' }

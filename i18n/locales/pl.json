@@ -8,6 +8,10 @@
       "title": "Nie ma takiej strony - gridlo.app",
       "description": "Ta strona nie istnieje."
     },
+    "design": {
+      "title": "Design system - gridlo.app",
+      "description": "Design system gridlo.app: logo, kolory, palety trackerów, typografia i komponenty, budowane z tego samego layera co apka."
+    },
     "ogAlt": "gridlo.app: rok programowania jako heatmapa w stylu GitHuba"
   },
   "nav": {
@@ -17,6 +21,7 @@
     "privacyPolicy": "Polityka prywatności",
     "download": "Pobierz",
     "language": "Język",
+    "design": "Design",
     "homeLink": "Strona główna gridlo.app"
   },
   "stores": {
@@ -78,5 +83,50 @@
     "title": "Nie ma takiej strony",
     "text": "Strona, której szukasz, nie istnieje albo została przeniesiona.",
     "back": "Wróć do gridlo.app"
+  },
+  "design": {
+    "heading": "Design system",
+    "lead": "Logo, kolory, typografia i komponenty gridlo.app. Strona jest budowana z tego samego layera Nuxt co apka, więc zawsze pokazuje aktualny stan.",
+    "repo": "gridlo-app/design na GitHubie",
+    "logo": {
+      "title": "Logo",
+      "lead": "Wycinek kalendarza 3×3 w zieleniach Programowania; najjaśniejszy kafelek to dziś.",
+      "dark": "Na ciemnym tle",
+      "light": "Na jasnym tle",
+      "minTitle": "Minimalne rozmiary",
+      "minMark": "Znak: 16 px",
+      "minLogo": "Logo: 18 px",
+      "downloads": "Pliki"
+    },
+    "colors": {
+      "title": "Kolory",
+      "lead": "Każdy tracker ma paletę pięciu poziomów: poziom 0 to pusty dzień, 1-4 rosną z aktywnością. W trybie ciemnym od przygaszonych do jasnych, w jasnym od bladych do głębokich.",
+      "palettes": "Palety trackerów",
+      "ui": "Tokeny UI",
+      "dark": "Tryb ciemny",
+      "light": "Tryb jasny",
+      "token": "Token",
+      "level": "Poziom {level}"
+    },
+    "type": {
+      "title": "Typografia",
+      "lead": "Space Grotesk w nagłówkach i liczbach, Inter we wszystkim innym. Oba fonty są serwowane z gridlo.app.",
+      "display": "Nagłówki, liczby · 500, 600, 700",
+      "body": "Tekst, etykiety · 400, 500, 600",
+      "sample": "Każdy dzień to kafelek"
+    },
+    "components": {
+      "title": "Komponenty",
+      "lead": "Te same komponenty Nuxt UI i ustawienia co w apce.",
+      "buttons": "Przyciski i przełączniki",
+      "primary": "Główny",
+      "secondary": "Drugorzędny",
+      "ghost": "Bez tła",
+      "iconOnly": "Udostępnij",
+      "switch": "Codzienne przypomnienie",
+      "tiles": "Kafelki heatmapy",
+      "tilesText": "Poziomy 0-4 palety trackera. Kafelki są kwadratowe, z zaokrągleniem 22%.",
+      "card": "Karta trackera"
+    }
   }
 }

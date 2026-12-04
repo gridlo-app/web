@@ -8,6 +8,10 @@
       "title": "Page not found - gridlo.app",
       "description": "This page does not exist."
     },
+    "design": {
+      "title": "Design system - gridlo.app",
+      "description": "The gridlo.app design system: logo, colours, tracker palettes, typography and components, built from the same layer as the app."
+    },
     "ogAlt": "gridlo.app: a year of coding as a GitHub-style heatmap"
   },
   "nav": {
@@ -17,6 +21,7 @@
     "privacyPolicy": "Privacy policy",
     "download": "Download",
     "language": "Language",
+    "design": "Design",
     "homeLink": "gridlo.app home"
   },
   "stores": {
@@ -78,5 +83,50 @@
     "title": "No such page",
     "text": "The page you are looking for does not exist or has moved.",
     "back": "Back to gridlo.app"
+  },
+  "design": {
+    "heading": "Design system",
+    "lead": "Logo, colours, type and components of gridlo.app. This page is built from the same Nuxt layer as the app, so it always shows what ships.",
+    "repo": "gridlo-app/design on GitHub",
+    "logo": {
+      "title": "Logo",
+      "lead": "A 3×3 piece of the calendar in the Coding greens; the brightest tile is today.",
+      "dark": "On a dark background",
+      "light": "On a light background",
+      "minTitle": "Minimum sizes",
+      "minMark": "Mark: 16 px",
+      "minLogo": "Logo: 18 px",
+      "downloads": "Files"
+    },
+    "colors": {
+      "title": "Colours",
+      "lead": "Every tracker has a five-level palette: level 0 is an empty day, 1-4 grow with activity. Dark mode runs from dim to bright, light mode from pale to deep.",
+      "palettes": "Tracker palettes",
+      "ui": "UI tokens",
+      "dark": "Dark mode",
+      "light": "Light mode",
+      "token": "Token",
+      "level": "Level {level}"
+    },
+    "type": {
+      "title": "Typography",
+      "lead": "Space Grotesk for headings and numbers, Inter for everything else. Both are served from gridlo.app.",
+      "display": "Headings, numbers · 500, 600, 700",
+      "body": "Text, labels · 400, 500, 600",
+      "sample": "Every day is a tile"
+    },
+    "components": {
+      "title": "Components",
+      "lead": "The same Nuxt UI components and settings as in the app.",
+      "buttons": "Buttons and switches",
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "ghost": "Ghost",
+      "iconOnly": "Share",
+      "switch": "Daily reminder",
+      "tiles": "Heatmap tiles",
+      "tilesText": "Levels 0-4 of a tracker palette. Tiles are square with a 22% corner radius.",
+      "card": "Tracker card"
+    }
   }
 }
