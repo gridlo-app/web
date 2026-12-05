@@ -106,6 +106,7 @@
       "dark": "Dark mode",
       "light": "Light mode",
       "token": "Token",
+      "palette": "Palette",
       "level": "Level {level}"
     },
     "type": {

@@ -128,36 +128,49 @@ const demoSwitch = ref(true)
         <h3 class="font-display text-[22px] font-bold">
           {{ t('design.colors.palettes') }}
         </h3>
-        <div class="mt-5 grid gap-x-10 gap-y-8 lg:grid-cols-2">
-          <div
-            v-for="mode in modes"
-            :key="mode"
-          >
-            <p class="mb-3 text-sm font-medium text-fg-muted">
-              {{ t(`design.colors.${mode}`) }}
-            </p>
-            <div
-              class="flex flex-col gap-2.5 rounded-2xl border border-panel-line p-4"
-              :style="{ background: pageBg[mode] }"
-            >
-              <div
-                v-for="palette in palettes"
-                :key="palette.id"
-                class="grid grid-cols-[64px_repeat(5,minmax(0,1fr))] items-center gap-1.5"
-              >
-                <span
-                  class="text-[13px] font-medium"
-                  :style="{ color: pageText[mode] }"
-                >{{ palette.id }}</span>
-                <span
-                  v-for="(hex, level) in palette[mode]"
-                  :key="level"
-                  :title="`${t('design.colors.level', { level })}: ${hex}`"
-                  class="flex h-9 items-end rounded-md px-1.5 pb-1 font-mono text-[10px] uppercase"
-                  :style="{ background: hex, color: level < 3 === (mode === 'dark') ? '#f0f2f4' : '#0e1013' }"
-                >{{ hex.slice(1) }}</span>
-              </div>
-            </div>
+        <div
+          v-for="mode in modes"
+          :key="mode"
+          class="mt-5"
+        >
+          <p class="mb-3 text-sm font-medium text-fg-muted">
+            {{ t(`design.colors.${mode}`) }}
+          </p>
+          <div class="overflow-x-auto rounded-2xl border border-panel-line">
+            <table class="w-full text-left text-sm">
+              <thead class="bg-panel text-fg-muted">
+                <tr>
+                  <th class="px-4 py-3 font-medium">
+                    {{ t('design.colors.palette') }}
+                  </th>
+                  <th
+                    v-for="level in 5"
+                    :key="level"
+                    class="px-4 py-3 font-medium"
+                  >
+                    {{ t('design.colors.level', { level: level - 1 }) }}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="palette in palettes"
+                  :key="palette.id"
+                  class="border-t border-panel-line"
+                >
+                  <td class="px-4 py-2.5 font-mono text-[13px]">
+                    {{ palette.id }}
+                  </td>
+                  <td
+                    v-for="(hex, level) in palette[mode]"
+                    :key="level"
+                    class="px-4 py-2.5"
+                  >
+                    <ColorValue :hex="hex" />
+                  </td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
 
@@ -194,13 +207,7 @@ const demoSwitch = ref(true)
                   :key="mode"
                   class="px-4 py-2.5"
                 >
-                  <span class="inline-flex items-center gap-2.5 font-mono text-[13px] text-fg-muted">
-                    <span
-                      class="size-5 rounded-md border border-btn-line"
-                      :style="{ background: token[mode] }"
-                    />
-                    {{ token[mode] }}
-                  </span>
+                  <ColorValue :hex="token[mode]" />
                 </td>
               </tr>
             </tbody>

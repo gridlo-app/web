@@ -106,6 +106,7 @@
       "dark": "Tryb ciemny",
       "light": "Tryb jasny",
       "token": "Token",
+      "palette": "Paleta",
       "level": "Poziom {level}"
     },
     "type": {
