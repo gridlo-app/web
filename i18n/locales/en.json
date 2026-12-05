@@ -123,7 +123,7 @@
       "secondary": "Secondary",
       "ghost": "Ghost",
       "iconOnly": "Share",
-      "switch": "Daily reminder",
+      "switch": "Show tab",
       "tiles": "Heatmap tiles",
       "tilesText": "Levels 0-4 of a tracker palette. Tiles are square with a 22% corner radius.",
       "card": "Tracker card"
