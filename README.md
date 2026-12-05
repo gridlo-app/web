@@ -27,7 +27,7 @@ pnpm generate          # static site in .output/public
 | `content/<locale>/*.md`  | Privacy policy and support pages; update `updated:` on every change      |
 | `app/utils/samples.ts`   | Fixed sample tiles of the tracker cards                                  |
 | `public/images/`         | Phone screen in the hero and the share card                              |
-| `public/og.png`, `og-pl.png` | Link preview images (1200×630)                                       |
+| `public/og.png`          | Link preview image (1200×630, English, for every language)               |
 | `public/badges/`         | Official store badges: `app-store-<locale>.svg`, `google-play-<locale>.png` |
 
 Texts use a plain hyphen `-`, never `—` or `–` (CI checks `i18n/` and `content/`), and always say "gridlo.app".

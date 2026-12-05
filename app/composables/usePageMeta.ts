@@ -1,21 +1,20 @@
 import type { MaybeRefOrGetter } from 'vue'
 
-const SITE_URL = 'https://gridlo.app'
+const OG_IMAGE = 'https://gridlo.app/og.png'
 
-/** Title, description and the Open Graph card (one per language) for a page. */
+/** Title, description and the Open Graph card (one image, in English, for every language) for a page. */
 export function usePageMeta(title: MaybeRefOrGetter<string>, description: MaybeRefOrGetter<string>) {
-  const { t, locale } = useI18n()
-  const image = computed(() => `${SITE_URL}/og${locale.value === 'en' ? '' : `-${locale.value}`}.png`)
+  const { t } = useI18n()
 
   useSeoMeta({
     title,
     description,
     ogTitle: title,
     ogDescription: description,
-    ogImage: image,
+    ogImage: OG_IMAGE,
     ogImageWidth: 1200,
     ogImageHeight: 630,
     ogImageAlt: () => t('meta.ogAlt'),
-    twitterImage: image
+    twitterImage: OG_IMAGE
   })
 }
