@@ -54,9 +54,13 @@ const demoSwitch = ref(true)
         />
         <div class="grid gap-6 md:grid-cols-2">
           <figure class="flex flex-col gap-3">
-            <div class="flex h-56 items-center justify-center gap-10 rounded-2xl border border-panel-line bg-panel">
+            <div class="flex flex-wrap items-center justify-center gap-10 rounded-2xl border border-panel-line bg-panel px-6 py-10">
               <GridloMark :size="88" />
               <GridloLogo :size="36" />
+              <GridloLogo
+                :size="72"
+                stacked
+              />
             </div>
             <figcaption class="text-sm text-fg-muted">
               {{ t('design.logo.dark') }}
@@ -64,12 +68,17 @@ const demoSwitch = ref(true)
           </figure>
           <figure class="flex flex-col gap-3">
             <div
-              class="flex h-56 items-center justify-center gap-10 rounded-2xl border border-panel-line"
+              class="flex flex-wrap items-center justify-center gap-10 rounded-2xl border border-panel-line px-6 py-10"
               :style="{ 'background': pageBg.light, '--hd-empty': emptyTile.light }"
             >
               <GridloMark :size="88" />
               <GridloLogo
                 :size="36"
+                :style="{ color: pageText.light }"
+              />
+              <GridloLogo
+                :size="72"
+                stacked
                 :style="{ color: pageText.light }"
               />
             </div>
