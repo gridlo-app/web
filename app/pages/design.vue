@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { LIGHT_PALETTES, PALETTES, PALETTE_IDS } from '#design/utils/palettes'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 usePageMeta(() => t('meta.design.title'), () => t('meta.design.description'))
 
@@ -19,6 +19,9 @@ const palettes = PALETTE_IDS.map(id => ({
 const modes = ['dark', 'light'] as const
 
 const sampleTracker = TRACKERS[0]!
+const sampleCount = computed(() => t('design.components.cardCount', {
+  count: new Intl.NumberFormat(locale.value === 'pl' ? 'pl-PL' : 'en-US').format(3017)
+}))
 const demoSwitch = ref(true)
 </script>
 
@@ -301,7 +304,7 @@ const demoSwitch = ref(true)
         <div class="max-w-110">
           <TrackerCard
             :name="t(`trackers.${sampleTracker.id}.name`)"
-            :text="t(`trackers.${sampleTracker.id}.text`)"
+            :text="sampleCount"
             :palette="sampleTracker.palette"
             :levels="sampleTracker.levels"
           />

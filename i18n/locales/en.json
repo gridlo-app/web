@@ -126,7 +126,8 @@
       "switch": "Show tab",
       "tiles": "Heatmap tiles",
       "tilesText": "Levels 0-4 of a tracker palette. Tiles are square with a 22% corner radius.",
-      "card": "Tracker card"
+      "card": "Tracker card",
+      "cardCount": "{count} contributions"
     }
   }
 }
