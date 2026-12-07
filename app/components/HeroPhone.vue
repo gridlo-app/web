@@ -1,12 +1,12 @@
 <script setup lang="ts">
-const { t } = useI18n()
+const { t, locale } = useI18n()
 </script>
 
 <template>
   <div class="relative w-[min(320px,80vw)] shrink-0 lg:mr-15">
     <div class="relative aspect-1/2 rounded-[52px] bg-linear-145 from-btn-line via-panel via-40% to-line p-1.25 shadow-[inset_0_0_0_1px_var(--hd-future-num),0_40px_100px_rgb(0_0_0/0.55),0_0_120px_color-mix(in_srgb,var(--pal-green-4)_12%,transparent)]">
       <img
-        src="/images/hero-screen.webp"
+        :src="`/images/hero-screen-${locale}.webp`"
         :alt="t('hero.screenAlt')"
         width="620"
         height="1260"

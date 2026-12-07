@@ -57,7 +57,7 @@
     "title": "Jak to działa",
     "lead": "Trzy kroki, prawie bez konfiguracji.",
     "connect": { "title": "Połącz", "text": "Zaloguj się do GitHuba, GitLaba lub Bitbucketa i zezwól na Apple Health albo Health Connect. Rok historii pojawi się od razu." },
-    "track": { "title": "Śledź", "text": "Dodaj własne nawyki - czytanie, wodę, bez telefonu po 21. Jedno stuknięcie zaznacza dzień." },
+    "track": { "title": "Śledź", "text": "Dodaj własne nawyki - czytanie, picie wody, bez telefonu po 21-tej. Jedno stuknięcie zaznacza dzień." },
     "share": { "title": "Udostępnij", "text": "Zamień dowolny tracker w czystą kartę na LinkedIna, Instagrama lub Facebooka - 12 miesięcy, 3 miesiące albo 30 dni." }
   },
   "shared": {

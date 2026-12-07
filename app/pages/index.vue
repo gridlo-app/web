@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 usePageMeta(() => t('meta.home.title'), () => t('meta.home.description'))
 
@@ -91,7 +91,7 @@ const promises = [
             :lead="t('shared.lead')"
           />
           <img
-            src="/images/share-coding-wide.webp"
+            :src="`/images/share-coding-wide-${locale}.webp`"
             :alt="t('shared.cardAlt')"
             width="1920"
             height="790"
