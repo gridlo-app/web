@@ -94,7 +94,7 @@ const promises = [
             :src="`/images/share-coding-wide-${locale}.webp`"
             :alt="t('shared.cardAlt')"
             width="1920"
-            height="790"
+            height="782"
             loading="lazy"
             class="mx-auto w-full max-w-240 rounded-[14px] border border-panel-line shadow-[0_20px_60px_rgb(0_0_0/0.45)]"
           >
