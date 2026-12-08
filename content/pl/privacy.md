@@ -15,7 +15,7 @@ gridlo.app tworzy niezależny programista z Polski. Pytania o prywatność: [sup
 
 - **Apple Health / Health Connect**: kroki, sen i treningi - tylko te rodzaje danych, które włączysz i na które pozwolisz. gridlo.app tylko czyta te dane; nigdy nie zapisuje niczego w Apple Health ani w Health Connect.
 - **GitHub, GitLab, Bitbucket**: gdy podłączysz konto, apka pobiera z tej usługi dzienne liczby aktywności (contributions, zdarzenia lub commity). Podany token dostępu zostaje w bezpiecznym magazynie urządzenia (Keychain / Keystore).
-- **To, co wpisujesz**: wartości twoich własnych trackerów, np. szklanki wody albo przeczytane strony.
+- **To, co wpisujesz**: wartości twoich własnych nawyków, np. szklanki wody albo przeczytane strony.
 
 ## Gdzie są twoje dane
 

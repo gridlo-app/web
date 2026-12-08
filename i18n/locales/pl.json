@@ -10,7 +10,7 @@
     },
     "design": {
       "title": "Design system - gridlo.app",
-      "description": "Design system gridlo.app: logo, kolory, palety trackerów, typografia i komponenty, budowane z tego samego layera co apka."
+      "description": "Design system gridlo.app: logo, kolory, palety nawyków, typografia i komponenty, budowane z tego samego layera co apka."
     },
     "ogAlt": "gridlo.app: rok programowania jako heatmapa w stylu GitHuba"
   },
@@ -36,8 +36,8 @@
     "title2": "systematyczność.",
     "title3": "Każdy dzień",
     "title4": "to kafelek.",
-    "lead": "gridlo.app pokazuje ostatnie 12 miesięcy twojego życia jako heatmapy w stylu GitHuba - kod, treningi, kroki, sen i dowolne nawyki. Jeden tracker na zakładkę, jeden kafelek na dzień.",
-    "screenAlt": "gridlo.app na telefonie: tracker Programowanie z listopadem jako kalendarzem zielonych kafelków",
+    "lead": "gridlo.app pokazuje ostatnie 12 miesięcy twojego życia jako heatmapy w stylu GitHuba - kod, treningi, kroki, sen i dowolne nawyki. Jeden nawyk na zakładkę, jeden kafelek na dzień.",
+    "screenAlt": "gridlo.app na telefonie: Programowanie z listopadem jako kalendarzem zielonych kafelków",
     "longestStreak": "Najdłuższa seria",
     "longestStreakValue": "41 dni",
     "stepsWeek": "Kroki w tym tygodniu",
@@ -45,20 +45,20 @@
   },
   "trackers": {
     "title": "Jedna apka. Każda seria.",
-    "lead": "Wbudowane trackery wypełniają się same z usług, których już używasz. Resztę dodasz sam.",
+    "lead": "Wbudowane nawyki wypełniają się same z usług, których już używasz. Resztę dodasz sam.",
     "coding": { "name": "Programowanie", "text": "aktywności z GitHuba, GitLaba i Bitbucketa" },
     "workouts": { "name": "Sport", "text": "bieganie, rower i siłownia z Apple Health i Health Connect" },
     "steps": { "name": "Kroki", "text": "kafelek za każdy dzień z 10 000 kroków" },
     "sleep": { "name": "Sen", "text": "noce z co najmniej 7 godzinami snu" },
     "reading": { "name": "Czytanie", "text": "dowolny nawyk wpisywany ręcznie, jedno stuknięcie dziennie" },
-    "water": { "name": "Woda", "text": "własne trackery, własne jednostki" }
+    "water": { "name": "Woda", "text": "własne nawyki, własne jednostki" }
   },
   "how": {
     "title": "Jak to działa",
     "lead": "Trzy kroki, prawie bez konfiguracji.",
     "connect": { "title": "Połącz", "text": "Zaloguj się do GitHuba, GitLaba lub Bitbucketa i zezwól na Apple Health albo Health Connect. Rok historii pojawi się od razu." },
     "track": { "title": "Śledź", "text": "Dodaj własne nawyki - czytanie, picie wody, bez telefonu po 21-tej. Jedno stuknięcie zaznacza dzień." },
-    "share": { "title": "Udostępnij", "text": "Zamień dowolny tracker w czystą kartę na LinkedIna, Instagrama lub Facebooka - 12 miesięcy, 3 miesiące albo 30 dni." }
+    "share": { "title": "Udostępnij", "text": "Zamień dowolny nawyk w czystą kartę na LinkedIna, Instagrama lub Facebooka - 12 miesięcy, 3 miesiące albo 30 dni." }
   },
   "shared": {
     "title": "Stworzone do dzielenia się",
@@ -100,8 +100,8 @@
     },
     "colors": {
       "title": "Kolory",
-      "lead": "Każdy tracker ma paletę pięciu poziomów: poziom 0 to pusty dzień, 1-4 rosną z aktywnością. W trybie ciemnym od przygaszonych do jasnych, w jasnym od bladych do głębokich.",
-      "palettes": "Palety trackerów",
+      "lead": "Każdy nawyk ma paletę pięciu poziomów: poziom 0 to pusty dzień, 1-4 rosną z aktywnością. W trybie ciemnym od przygaszonych do jasnych, w jasnym od bladych do głębokich.",
+      "palettes": "Palety nawyków",
       "ui": "Tokeny UI",
       "dark": "Tryb ciemny",
       "light": "Tryb jasny",
@@ -126,8 +126,8 @@
       "iconOnly": "Udostępnij",
       "switch": "Pokazuj zakładkę",
       "tiles": "Kafelki heatmapy",
-      "tilesText": "Poziomy 0-4 palety trackera. Kafelki są kwadratowe, z zaokrągleniem 22%.",
-      "card": "Karta trackera",
+      "tilesText": "Poziomy 0-4 palety nawyku. Kafelki są kwadratowe, z zaokrągleniem 22%.",
+      "card": "Karta nawyku",
       "cardCount": "{count} aktywności"
     }
   }
