@@ -19,7 +19,7 @@ Napisz na [support@gridlo.app](mailto:support@gridlo.app). Zwykle odpowiadamy w 
 
 ## Brak kroków, snu albo treningów?
 
-- iPhone: Ustawienia → Zdrowie → Dostęp do danych i urządzenia → Gridlo, a potem włącz dane, które chcesz.
+- iPhone: otwórz aplikację Zdrowie → zdjęcie profilu → Aplikacje → Gridlo, a potem włącz dane, które chcesz.
 - Android: otwórz Health Connect → Uprawnienia aplikacji → Gridlo.
 - Treningi pojawiają się tylko wtedy, gdy są zapisane jako treningi w Apple Health lub Health Connect (przez zegarek albo apkę sportową).
 

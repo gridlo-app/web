@@ -19,7 +19,7 @@ Email [support@gridlo.app](mailto:support@gridlo.app). We usually reply within a
 
 ## No steps, sleep or workouts?
 
-- iPhone: Settings → Health → Data Access & Devices → Gridlo, and turn on the data you want.
+- iPhone: open the Health app → profile picture → Apps → Gridlo, and turn on the data you want.
 - Android: open Health Connect → App permissions → Gridlo.
 - Workouts appear only if they are saved as workouts in Apple Health or Health Connect (by your watch or a sports app).
 
