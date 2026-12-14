@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - chaque jour est une case",
+      "description": "gridlo.app affiche les 12 derniers mois de ta vie sous forme de heatmaps façon GitHub : programmation, entraînements, pas, sommeil et toutes les habitudes de ton choix. Pour iPhone, iPad et Android."
+    },
+    "notFound": {
+      "title": "Page introuvable - gridlo.app",
+      "description": "Cette page n’existe pas."
+    },
+    "design": {
+      "title": "Design system - gridlo.app",
+      "description": "Le design system de gridlo.app : logo, couleurs, palettes des habitudes, typographie et composants, construits à partir de la même couche que l’app."
+    },
+    "ogAlt": "gridlo.app : une année de programmation sous forme de heatmap façon GitHub"
+  },
+  "nav": {
+    "home": "Accueil",
+    "support": "Aide",
+    "privacy": "Confidentialité",
+    "privacyPolicy": "Politique de confidentialité",
+    "download": "Télécharger",
+    "language": "Langue",
+    "design": "Design",
+    "homeLink": "Accueil de gridlo.app"
+  },
+  "stores": {
+    "comingSoon": "Bientôt sur iOS et Android",
+    "comingSoonIos": "Bientôt sur iOS",
+    "comingSoonAndroid": "Bientôt sur Android",
+    "appStore": "Télécharger dans l’App Store",
+    "googlePlay": "Disponible sur Google Play"
+  },
+  "hero": {
+    "title1": "Vois ta",
+    "title2": "régularité.",
+    "title3": "Chaque jour",
+    "title4": "est une case.",
+    "lead": "gridlo.app affiche les 12 derniers mois de ta vie sous forme de heatmaps façon GitHub - programmation, entraînements, pas, sommeil et toutes les habitudes de ton choix. Un onglet par habitude, une case par jour.",
+    "screenAlt": "gridlo.app sur un téléphone : l’habitude Programmation avec novembre en calendrier de cases vertes",
+    "longestStreak": "Plus longue série",
+    "longestStreakValue": "41 jours",
+    "stepsWeek": "Pas cette semaine",
+    "stepsWeekValue": "7 / 7 objectifs"
+  },
+  "trackers": {
+    "title": "Une app. Toutes tes séries.",
+    "lead": "Les habitudes intégrées se remplissent toutes seules grâce aux services que tu utilises déjà. Pour le reste, crée les tiennes.",
+    "coding": { "name": "Programmation", "text": "contributions depuis GitHub, GitLab et Bitbucket" },
+    "workouts": { "name": "Entraînements", "text": "courses, sorties vélo et salle de sport depuis Apple Santé et Health Connect" },
+    "steps": { "name": "Pas", "text": "une case pour chaque jour à 10 000 pas" },
+    "sleep": { "name": "Sommeil", "text": "les nuits d’au moins 7 heures" },
+    "reading": { "name": "Lecture", "text": "toute habitude notée à la main, un toucher par jour" },
+    "water": { "name": "Eau", "text": "tes propres habitudes, tes propres unités" }
+  },
+  "how": {
+    "title": "Comment ça marche",
+    "lead": "Trois étapes, presque rien à configurer.",
+    "connect": { "title": "Connecte", "text": "Connecte-toi à GitHub, GitLab ou Bitbucket et autorise Apple Santé ou Health Connect. Une année entière s’affiche aussitôt." },
+    "track": { "title": "Note", "text": "Ajoute tes propres habitudes - lecture, eau, pas de téléphone après 21 h. Un toucher marque le jour." },
+    "share": { "title": "Partage", "text": "Transforme n’importe quelle habitude en une jolie carte pour LinkedIn, Instagram ou Facebook - 12 mois, 3 mois ou 30 jours." }
+  },
+  "shared": {
+    "title": "Fait pour être partagé",
+    "lead": "Publie ton année, ton trimestre ou tes 30 derniers jours. La carte suit le thème et la langue de ton app.",
+    "cardAlt": "Une carte gridlo.app : Programmation, déc. 2025 - nov. 2026, 1 927 contributions, 264 jours actifs, plus longue série de 16 jours"
+  },
+  "private": {
+    "title": "Privé dès la conception",
+    "lead": "gridlo.app est ton tableau de bord personnel, pas un réseau social.",
+    "account": { "title": "Sans compte", "text": "Pas d’inscription, pas de profil, pas d’abonnés. Juste toi et tes cases." },
+    "phone": { "title": "Sur ton téléphone", "text": "Tes données restent sur l’appareil. Il n’y a aucun serveur gridlo.app." },
+    "readOnly": { "title": "Lecture seule", "text": "gridlo.app lit seulement ton activité. Il ne publie rien, ne fait aucun commit et ne modifie rien." }
+  },
+  "cta": {
+    "title": "Remplis ta première case.",
+    "lead": "Gratuit sur iPhone, iPad et Android."
+  },
+  "legal": {
+    "lastUpdated": "Dernière mise à jour : {date}"
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "text": "La page que tu cherches n’existe pas ou a été déplacée.",
+    "back": "Retour à gridlo.app"
+  },
+  "design": {
+    "heading": "Design system",
+    "lead": "Logo, couleurs, typographie et composants de gridlo.app. Cette page est construite à partir de la même couche Nuxt que l’app : elle montre toujours ce qui est publié.",
+    "repo": "gridlo-app/design sur GitHub",
+    "logo": {
+      "title": "Logo",
+      "lead": "Un morceau 3×3 du calendrier dans les verts de Programmation ; la case la plus claire, c’est aujourd’hui.",
+      "dark": "Sur fond sombre",
+      "light": "Sur fond clair",
+      "minTitle": "Tailles minimales",
+      "minMark": "Symbole : 16 px",
+      "minLogo": "Logo : 18 px",
+      "downloads": "Fichiers"
+    },
+    "colors": {
+      "title": "Couleurs",
+      "lead": "Chaque habitude a une palette à cinq niveaux : le niveau 0 est un jour vide, 1-4 augmentent avec l’activité. En mode sombre, du terne au lumineux ; en mode clair, du pâle au soutenu.",
+      "palettes": "Palettes des habitudes",
+      "ui": "Tokens de l’interface",
+      "dark": "Mode sombre",
+      "light": "Mode clair",
+      "token": "Token",
+      "palette": "Palette",
+      "level": "Niveau {level}"
+    },
+    "type": {
+      "title": "Typographie",
+      "lead": "Space Grotesk pour les titres et les chiffres, Inter pour tout le reste. Les deux sont servies depuis gridlo.app.",
+      "display": "Titres, chiffres · 500, 600, 700",
+      "body": "Texte, libellés · 400, 500, 600",
+      "sample": "Chaque jour est une case"
+    },
+    "components": {
+      "title": "Composants",
+      "lead": "Les mêmes composants et réglages Nuxt UI que dans l’app.",
+      "buttons": "Boutons et interrupteurs",
+      "primary": "Principal",
+      "secondary": "Secondaire",
+      "ghost": "Fantôme",
+      "iconOnly": "Partager",
+      "switch": "Afficher l’onglet",
+      "tiles": "Cases de la heatmap",
+      "tilesText": "Niveaux 0-4 d’une palette. Les cases sont carrées, avec un rayon d’angle de 22 %.",
+      "card": "Carte d’habitude",
+      "cardCount": "{count} contributions"
+    }
+  }
+}

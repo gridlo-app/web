@@ -63,7 +63,11 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/privacy', '/support', '/design', '/pl', '/pl/privacy', '/pl/support', '/pl/design', '/404', '/sitemap.xml']
+      routes: [
+        ...['', '/pl', '/de', '/es', '/fr', '/ja'].flatMap(prefix => [prefix || '/', `${prefix}/privacy`, `${prefix}/support`, `${prefix}/design`]),
+        '/404',
+        '/sitemap.xml'
+      ]
     }
   },
 
@@ -95,14 +99,18 @@ export default defineNuxtConfig({
     }
   },
 
-  // Spec "Języki": EN under /, PL under /pl, no redirect by browser language, only the EN · PL switch.
+  // Spec "Języki": EN under /, the others under /<code>, no redirect by browser language.
   i18n: {
     baseUrl: 'https://gridlo.app',
     strategy: 'prefix_except_default',
     defaultLocale: 'en',
     locales: [
       { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
-      { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json' }
+      { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json' },
+      { code: 'de', language: 'de-DE', name: 'Deutsch', file: 'de.json' },
+      { code: 'es', language: 'es-ES', name: 'Español', file: 'es.json' },
+      { code: 'fr', language: 'fr-FR', name: 'Français', file: 'fr.json' },
+      { code: 'ja', language: 'ja-JP', name: '日本語', file: 'ja.json' }
     ],
     detectBrowserLanguage: false
   },

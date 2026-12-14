@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - 毎日が1マス",
+      "description": "gridlo.appは、あなたの直近12か月をGitHub風のヒートマップで表示します。コーディング、ワークアウト、歩数、睡眠、そして自分で選んだ習慣。iPhone、iPad、Android対応。"
+    },
+    "notFound": {
+      "title": "ページが見つかりません - gridlo.app",
+      "description": "このページは存在しません。"
+    },
+    "design": {
+      "title": "デザインシステム - gridlo.app",
+      "description": "gridlo.appのデザインシステム。ロゴ、カラー、習慣のパレット、タイポグラフィ、コンポーネントを、アプリと同じレイヤーから構築しています。"
+    },
+    "ogAlt": "gridlo.app：1年分のコーディングをGitHub風のヒートマップで表示"
+  },
+  "nav": {
+    "home": "ホーム",
+    "support": "サポート",
+    "privacy": "プライバシー",
+    "privacyPolicy": "プライバシーポリシー",
+    "download": "ダウンロード",
+    "language": "言語",
+    "design": "デザイン",
+    "homeLink": "gridlo.appのホーム"
+  },
+  "stores": {
+    "comingSoon": "iOSとAndroidで近日公開",
+    "comingSoonIos": "iOSで近日公開",
+    "comingSoonAndroid": "Androidで近日公開",
+    "appStore": "App Storeからダウンロード",
+    "googlePlay": "Google Playで手に入れよう"
+  },
+  "hero": {
+    "title1": "続ける力を、",
+    "title2": "目に見える形に。",
+    "title3": "毎日が",
+    "title4": "1マス。",
+    "lead": "gridlo.appは、あなたの直近12か月をGitHub風のヒートマップで表示します。コーディング、ワークアウト、歩数、睡眠、そして自分で選んだ習慣。1つの習慣に1つのタブ、1日に1マス。",
+    "screenAlt": "スマートフォンに表示されたgridlo.app：コーディングの習慣で、11月が緑のマスのカレンダーになっている",
+    "longestStreak": "最長連続",
+    "longestStreakValue": "41日",
+    "stepsWeek": "今週の歩数",
+    "stepsWeekValue": "目標 7 / 7"
+  },
+  "trackers": {
+    "title": "1つのアプリで、すべての連続記録を。",
+    "lead": "組み込みの習慣は、いつも使っているサービスから自動で記録されます。それ以外は自分で習慣を追加できます。",
+    "coding": { "name": "コーディング", "text": "GitHub、GitLab、Bitbucketのコントリビューション" },
+    "workouts": { "name": "ワークアウト", "text": "Apple ヘルスケアとHealth Connectのランニング、サイクリング、ジム" },
+    "steps": { "name": "歩数", "text": "1万歩を達成した日ごとに1マス" },
+    "sleep": { "name": "睡眠", "text": "7時間以上眠れた夜" },
+    "reading": { "name": "読書", "text": "手動で記録する習慣も、1日1タップで" },
+    "water": { "name": "水", "text": "自分だけの習慣を、自分だけの単位で" }
+  },
+  "how": {
+    "title": "使い方",
+    "lead": "3ステップ、面倒な設定はほとんどありません。",
+    "connect": { "title": "接続", "text": "GitHub、GitLab、Bitbucketにサインインし、Apple ヘルスケアまたはHealth Connectへのアクセスを許可します。1年分の記録がすぐに表示されます。" },
+    "track": { "title": "記録", "text": "読書、水、21時以降はスマホを見ないなど、自分の習慣を追加しましょう。1タップでその日を記録できます。" },
+    "share": { "title": "共有", "text": "どの習慣も、LinkedIn、Instagram、Facebook向けのきれいなカードにできます。期間は12か月、3か月、30日から選べます。" }
+  },
+  "shared": {
+    "title": "シェアしたくなるデザイン",
+    "lead": "1年、四半期、直近30日の記録を投稿しましょう。カードはアプリのテーマと言語に合わせて作られます。",
+    "cardAlt": "gridlo.appの共有カード：コーディング、2025年12月 - 2026年11月、1,927 コントリビューション、活動日 264日、最長連続 16日"
+  },
+  "private": {
+    "title": "プライバシーを最優先に",
+    "lead": "gridlo.appは自分のためのダッシュボードです。SNSではありません。",
+    "account": { "title": "アカウント不要", "text": "登録もプロフィールもフォロワーもなし。あなたとあなたのマスだけ。" },
+    "phone": { "title": "データは端末に", "text": "データは端末に保存されます。gridlo.appのサーバーはありません。" },
+    "readOnly": { "title": "読み取り専用", "text": "gridlo.appはアクティビティを読み取るだけ。投稿、コミット、変更は一切しません。" }
+  },
+  "cta": {
+    "title": "最初の1マスを始めよう。",
+    "lead": "iPhone、iPad、Androidで無料。"
+  },
+  "legal": {
+    "lastUpdated": "最終更新日：{date}"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "text": "お探しのページは存在しないか、移動しました。",
+    "back": "gridlo.appに戻る"
+  },
+  "design": {
+    "heading": "デザインシステム",
+    "lead": "gridlo.appのロゴ、カラー、書体、コンポーネント。このページはアプリと同じNuxtレイヤーから作られているため、常にリリース中のデザインを表示します。",
+    "repo": "GitHubのgridlo-app/design",
+    "logo": {
+      "title": "ロゴ",
+      "lead": "コーディングの緑で描いたカレンダーの3×3部分。いちばん明るいマスが今日です。",
+      "dark": "暗い背景",
+      "light": "明るい背景",
+      "minTitle": "最小サイズ",
+      "minMark": "マーク：16 px",
+      "minLogo": "ロゴ：18 px",
+      "downloads": "ファイル"
+    },
+    "colors": {
+      "title": "カラー",
+      "lead": "習慣ごとに5段階のパレットがあります。レベル0は記録のない日、1-4は活動量に応じて濃くなります。ダークモードでは暗い色から明るい色へ、ライトモードでは淡い色から濃い色へ。",
+      "palettes": "習慣のパレット",
+      "ui": "UIトークン",
+      "dark": "ダークモード",
+      "light": "ライトモード",
+      "token": "トークン",
+      "palette": "パレット",
+      "level": "レベル {level}"
+    },
+    "type": {
+      "title": "タイポグラフィ",
+      "lead": "見出しと数字にはSpace Grotesk、それ以外にはInter。どちらもgridlo.appから配信しています。",
+      "display": "見出し、数字 · 500, 600, 700",
+      "body": "本文、ラベル · 400, 500, 600",
+      "sample": "毎日が1マス"
+    },
+    "components": {
+      "title": "コンポーネント",
+      "lead": "アプリと同じNuxt UIのコンポーネントと設定。",
+      "buttons": "ボタンとスイッチ",
+      "primary": "プライマリ",
+      "secondary": "セカンダリ",
+      "ghost": "ゴースト",
+      "iconOnly": "共有",
+      "switch": "タブを表示",
+      "tiles": "ヒートマップのマス",
+      "tilesText": "パレットのレベル0-4。マスは正方形で、角の半径は22%です。",
+      "card": "習慣カード",
+      "cardCount": "{count} コントリビューション"
+    }
+  }
+}

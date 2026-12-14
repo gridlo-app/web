@@ -20,7 +20,7 @@ const modes = ['dark', 'light'] as const
 
 const sampleTracker = TRACKERS[0]!
 const sampleCount = computed(() => t('design.components.cardCount', {
-  count: new Intl.NumberFormat(locale.value === 'pl' ? 'pl-PL' : 'en-US').format(3017)
+  count: new Intl.NumberFormat(locale.value).format(3017)
 }))
 const demoSwitch = ref(true)
 </script>

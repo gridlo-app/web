@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - cada día es una casilla",
+      "description": "gridlo.app muestra los últimos 12 meses de tu vida como mapas de calor al estilo de GitHub: programación, entrenamientos, pasos, sueño y cualquier hábito que elijas. Para iPhone, iPad y Android."
+    },
+    "notFound": {
+      "title": "Página no encontrada - gridlo.app",
+      "description": "Esta página no existe."
+    },
+    "design": {
+      "title": "Sistema de diseño - gridlo.app",
+      "description": "El sistema de diseño de gridlo.app: logotipo, colores, paletas de los hábitos, tipografía y componentes, creados desde la misma capa que la app."
+    },
+    "ogAlt": "gridlo.app: un año de programación como mapa de calor al estilo de GitHub"
+  },
+  "nav": {
+    "home": "Inicio",
+    "support": "Ayuda",
+    "privacy": "Privacidad",
+    "privacyPolicy": "Política de privacidad",
+    "download": "Descargar",
+    "language": "Idioma",
+    "design": "Diseño",
+    "homeLink": "Inicio de gridlo.app"
+  },
+  "stores": {
+    "comingSoon": "Muy pronto en iOS y Android",
+    "comingSoonIos": "Muy pronto en iOS",
+    "comingSoonAndroid": "Muy pronto en Android",
+    "appStore": "Descárgalo en el App Store",
+    "googlePlay": "Disponible en Google Play"
+  },
+  "hero": {
+    "title1": "Mira tu",
+    "title2": "constancia.",
+    "title3": "Cada día",
+    "title4": "es una casilla.",
+    "lead": "gridlo.app muestra los últimos 12 meses de tu vida como mapas de calor al estilo de GitHub - programación, entrenamientos, pasos, sueño y cualquier hábito que elijas. Una pestaña por hábito, una casilla por día.",
+    "screenAlt": "gridlo.app en un teléfono: el hábito Programación con noviembre como un calendario de casillas verdes",
+    "longestStreak": "Racha más larga",
+    "longestStreakValue": "41 días",
+    "stepsWeek": "Pasos esta semana",
+    "stepsWeekValue": "7 / 7 objetivos"
+  },
+  "trackers": {
+    "title": "Una app. Todas tus rachas.",
+    "lead": "Los hábitos integrados se rellenan solos con los servicios que ya usas. Para todo lo demás, crea los tuyos.",
+    "coding": { "name": "Programación", "text": "contribuciones de GitHub, GitLab y Bitbucket" },
+    "workouts": { "name": "Entrenamientos", "text": "carreras, salidas en bici y gimnasio desde Apple Salud y Health Connect" },
+    "steps": { "name": "Pasos", "text": "una casilla por cada día con 10 000 pasos" },
+    "sleep": { "name": "Sueño", "text": "noches de al menos 7 horas" },
+    "reading": { "name": "Lectura", "text": "cualquier hábito que anotes a mano, un toque al día" },
+    "water": { "name": "Agua", "text": "tus propios hábitos, tus propias unidades" }
+  },
+  "how": {
+    "title": "Cómo funciona",
+    "lead": "Tres pasos, casi sin configurar nada.",
+    "connect": { "title": "Conecta", "text": "Inicia sesión en GitHub, GitLab o Bitbucket y permite el acceso a Apple Salud o Health Connect. Un año entero aparece al instante." },
+    "track": { "title": "Registra", "text": "Añade tus propios hábitos - lectura, agua, nada de móvil después de las 21:00. Un toque marca el día." },
+    "share": { "title": "Comparte", "text": "Convierte cualquier hábito en una tarjeta bonita para LinkedIn, Instagram o Facebook - 12 meses, 3 meses o 30 días." }
+  },
+  "shared": {
+    "title": "Hecho para compartir",
+    "lead": "Publica tu año, tu trimestre o tus últimos 30 días. La tarjeta sigue el tema y el idioma de tu app.",
+    "cardAlt": "Una tarjeta de gridlo.app: Programación, dic. 2025 - nov. 2026, 1927 contribuciones, 264 días activos, racha más larga de 16 días"
+  },
+  "private": {
+    "title": "Privado por diseño",
+    "lead": "gridlo.app es tu panel personal, no una red social.",
+    "account": { "title": "Sin cuenta", "text": "Sin registro, sin perfil, sin seguidores. Solo tú y tus casillas." },
+    "phone": { "title": "En tu teléfono", "text": "Tus datos se quedan en tu dispositivo. No hay ningún servidor de gridlo.app." },
+    "readOnly": { "title": "Solo lectura", "text": "gridlo.app solo lee tu actividad. Nunca publica, hace commits ni cambia nada." }
+  },
+  "cta": {
+    "title": "Empieza tu primera casilla.",
+    "lead": "Gratis en iPhone, iPad y Android."
+  },
+  "legal": {
+    "lastUpdated": "Última actualización: {date}"
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "La página que buscas no existe o se ha movido.",
+    "back": "Volver a gridlo.app"
+  },
+  "design": {
+    "heading": "Sistema de diseño",
+    "lead": "Logotipo, colores, tipografía y componentes de gridlo.app. Esta página se crea desde la misma capa de Nuxt que la app, así que siempre muestra lo que se publica.",
+    "repo": "gridlo-app/design en GitHub",
+    "logo": {
+      "title": "Logotipo",
+      "lead": "Un trozo de 3×3 del calendario en los verdes de Programación; la casilla más brillante es hoy.",
+      "dark": "Sobre fondo oscuro",
+      "light": "Sobre fondo claro",
+      "minTitle": "Tamaños mínimos",
+      "minMark": "Símbolo: 16 px",
+      "minLogo": "Logotipo: 18 px",
+      "downloads": "Archivos"
+    },
+    "colors": {
+      "title": "Colores",
+      "lead": "Cada hábito tiene una paleta de cinco niveles: el nivel 0 es un día vacío, 1-4 crecen con la actividad. En modo oscuro van de tenue a brillante, en modo claro de pálido a intenso.",
+      "palettes": "Paletas de los hábitos",
+      "ui": "Tokens de la interfaz",
+      "dark": "Modo oscuro",
+      "light": "Modo claro",
+      "token": "Token",
+      "palette": "Paleta",
+      "level": "Nivel {level}"
+    },
+    "type": {
+      "title": "Tipografía",
+      "lead": "Space Grotesk para títulos y números, Inter para todo lo demás. Ambas se sirven desde gridlo.app.",
+      "display": "Títulos, números · 500, 600, 700",
+      "body": "Texto, etiquetas · 400, 500, 600",
+      "sample": "Cada día es una casilla"
+    },
+    "components": {
+      "title": "Componentes",
+      "lead": "Los mismos componentes y ajustes de Nuxt UI que en la app.",
+      "buttons": "Botones e interruptores",
+      "primary": "Principal",
+      "secondary": "Secundario",
+      "ghost": "Fantasma",
+      "iconOnly": "Compartir",
+      "switch": "Mostrar pestaña",
+      "tiles": "Casillas del mapa de calor",
+      "tilesText": "Niveles 0-4 de una paleta. Las casillas son cuadradas, con un radio de esquina del 22 %.",
+      "card": "Tarjeta de hábito",
+      "cardCount": "{count} contribuciones"
+    }
+  }
+}

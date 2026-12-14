@@ -91,7 +91,7 @@ const promises = [
             :lead="t('shared.lead')"
           />
           <img
-            :src="`/images/share-coding-wide-${locale}.webp`"
+            :src="`/images/share-coding-wide-${assetLocale(locale)}.webp`"
             :alt="t('shared.cardAlt')"
             width="1920"
             height="782"

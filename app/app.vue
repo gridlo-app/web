@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { en, pl } from '@nuxt/ui/locale'
+import { de, en, es, fr, ja, pl } from '@nuxt/ui/locale'
 
+const uiLocales = { de, en, es, fr, ja, pl }
 const { locale } = useI18n()
-const uiLocale = computed(() => (locale.value === 'pl' ? pl : en))
+const uiLocale = computed(() => uiLocales[locale.value as keyof typeof uiLocales] ?? en)
 
 // hreflang, canonical, og:locale and <html lang> for the current page, as the i18n module builds them.
 const i18nHead = useLocaleHead({ seo: true })

@@ -3,7 +3,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-const files = ['en', 'pl']
+const files = ['en', 'pl', 'de', 'es', 'fr', 'ja']
 const flat = (obj, prefix = '') => Object.entries(obj).flatMap(([k, v]) =>
   v && typeof v === 'object' ? flat(v, `${prefix}${k}.`) : [`${prefix}${k}`])
 const keys = Object.fromEntries(files.map(f => [f, new Set(flat(JSON.parse(readFileSync(new URL(`../i18n/locales/${f}.json`, import.meta.url), 'utf8'))))]))

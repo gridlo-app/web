@@ -1,7 +1,7 @@
 # gridlo.app website
 
-Static site for [gridlo.app](https://gridlo.app): the landing page, `/privacy` and `/support`, in English (`/`) and
-Polish (`/pl`). Nuxt 4 + Nuxt UI, generated with `nuxt generate` and hosted on GitHub Pages.
+Static site for [gridlo.app](https://gridlo.app): the landing page, `/privacy` and `/support`, in English (`/`), Polish (`/pl`),
+German (`/de`), Spanish (`/es`), French (`/fr`) and Japanese (`/ja`). Nuxt 4 + Nuxt UI, generated with `nuxt generate` and hosted on GitHub Pages.
 
 Colours, fonts, palettes, icons and the logo come from the [`gridlo-app/design`](https://github.com/gridlo-app/design)
 layer; this repo keeps no copies of them.
@@ -23,12 +23,12 @@ pnpm generate          # static site in .output/public
 | Path                     | What                                                                     |
 |--------------------------|--------------------------------------------------------------------------|
 | `app/app.config.ts`      | Store links: `stores.ios` / `stores.android`, `null` = "Coming soon"     |
-| `i18n/locales/`          | Landing page texts, EN and PL                                            |
+| `i18n/locales/`          | Landing page texts, one file per language                                |
 | `content/<locale>/*.md`  | Privacy policy and support pages; update `updated:` on every change      |
 | `app/utils/samples.ts`   | Fixed sample tiles of the tracker cards                                  |
-| `public/images/`         | Phone screen in the hero and the share card                              |
+| `public/images/`         | Phone screen in the hero and the share card (EN, PL; others use EN)      |
 | `public/og.png`          | Link preview image (1200×630, English, for every language)               |
-| `public/badges/`         | Official store badges: `app-store-<locale>.svg`, `google-play-<locale>.png` |
+| `public/badges/`         | Official store badges: `app-store-<locale>.svg`, `google-play-<locale>.png` (EN, PL; others use EN) |
 
 Texts use a plain hyphen `-`, never `—` or `–` (CI checks `i18n/` and `content/`), and always say "gridlo.app".
 

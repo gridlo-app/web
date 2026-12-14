@@ -9,7 +9,7 @@ const doc = computed(() => legalDoc(locale.value, props.page))
 const subtitle = computed(() => {
   const { updated, subtitle } = doc.value.meta
   if (!updated) return subtitle
-  const date = new Intl.DateTimeFormat(locale.value === 'pl' ? 'pl-PL' : 'en-GB', { dateStyle: 'long' })
+  const date = new Intl.DateTimeFormat(locale.value === 'en' ? 'en-GB' : locale.value, { dateStyle: 'long' })
     .format(new Date(updated))
   return t('legal.lastUpdated', { date })
 })

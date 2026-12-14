@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "home": {
+      "title": "gridlo.app - jeder Tag ist eine Kachel",
+      "description": "gridlo.app zeigt die letzten 12 Monate deines Lebens als Heatmaps im GitHub-Stil: Programmieren, Training, Schritte, Schlaf und jede Gewohnheit, die du wählst. Für iPhone, iPad und Android."
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden - gridlo.app",
+      "description": "Diese Seite gibt es nicht."
+    },
+    "design": {
+      "title": "Designsystem - gridlo.app",
+      "description": "Das Designsystem von gridlo.app: Logo, Farben, Paletten der Gewohnheiten, Typografie und Komponenten, aus derselben Ebene gebaut wie die App."
+    },
+    "ogAlt": "gridlo.app: ein Jahr Programmieren als Heatmap im GitHub-Stil"
+  },
+  "nav": {
+    "home": "Start",
+    "support": "Hilfe",
+    "privacy": "Datenschutz",
+    "privacyPolicy": "Datenschutzerklärung",
+    "download": "Laden",
+    "language": "Sprache",
+    "design": "Design",
+    "homeLink": "Startseite von gridlo.app"
+  },
+  "stores": {
+    "comingSoon": "Bald für iOS und Android",
+    "comingSoonIos": "Bald für iOS",
+    "comingSoonAndroid": "Bald für Android",
+    "appStore": "Laden im App Store",
+    "googlePlay": "Jetzt bei Google Play"
+  },
+  "hero": {
+    "title1": "Sieh deine",
+    "title2": "Beständigkeit.",
+    "title3": "Jeder Tag",
+    "title4": "ist eine Kachel.",
+    "lead": "gridlo.app zeigt die letzten 12 Monate deines Lebens als Heatmaps im GitHub-Stil - Programmieren, Training, Schritte, Schlaf und jede Gewohnheit, die du wählst. Ein Tab pro Gewohnheit, eine Kachel pro Tag.",
+    "screenAlt": "gridlo.app auf einem Telefon: die Gewohnheit Programmieren mit dem November als Kalender aus grünen Kacheln",
+    "longestStreak": "Längste Serie",
+    "longestStreakValue": "41 Tage",
+    "stepsWeek": "Schritte diese Woche",
+    "stepsWeekValue": "7 / 7 Ziele"
+  },
+  "trackers": {
+    "title": "Eine App. Jede Serie.",
+    "lead": "Die eingebauten Gewohnheiten füllen sich selbst aus den Diensten, die du schon nutzt. Für alles andere legst du eigene an.",
+    "coding": { "name": "Programmieren", "text": "Beiträge aus GitHub, GitLab und Bitbucket" },
+    "workouts": { "name": "Training", "text": "Läufe, Radtouren und Fitnessstudio aus Apple Health und Health Connect" },
+    "steps": { "name": "Schritte", "text": "eine Kachel für jeden Tag mit 10.000 Schritten" },
+    "sleep": { "name": "Schlaf", "text": "Nächte mit mindestens 7 Stunden" },
+    "reading": { "name": "Lesen", "text": "jede Gewohnheit, die du selbst einträgst, ein Tippen pro Tag" },
+    "water": { "name": "Wasser", "text": "eigene Gewohnheiten, eigene Einheiten" }
+  },
+  "how": {
+    "title": "So funktioniert’s",
+    "lead": "Drei Schritte, kaum Einrichtung.",
+    "connect": { "title": "Verbinden", "text": "Melde dich bei GitHub, GitLab oder Bitbucket an und erlaube den Zugriff auf Apple Health oder Health Connect. Ein ganzes Jahr erscheint sofort." },
+    "track": { "title": "Festhalten", "text": "Füge eigene Gewohnheiten hinzu - Lesen, Wasser, kein Handy nach 21 Uhr. Ein Tippen markiert den Tag." },
+    "share": { "title": "Teilen", "text": "Mach aus jeder Gewohnheit eine schöne Karte für LinkedIn, Instagram oder Facebook - 12 Monate, 3 Monate oder 30 Tage." }
+  },
+  "shared": {
+    "title": "Gemacht zum Teilen",
+    "lead": "Teile dein Jahr, dein Quartal oder deine letzten 30 Tage. Die Karte folgt dem Design und der Sprache deiner App.",
+    "cardAlt": "Eine Karte von gridlo.app: Programmieren, Dez. 2025 - Nov. 2026, 1.927 Beiträge, 264 aktive Tage, längste Serie 16 Tage"
+  },
+  "private": {
+    "title": "Privat von Anfang an",
+    "lead": "gridlo.app ist dein persönliches Dashboard, kein soziales Netzwerk.",
+    "account": { "title": "Kein Konto", "text": "Keine Anmeldung, kein Profil, keine Follower. Nur du und deine Kacheln." },
+    "phone": { "title": "Auf deinem Telefon", "text": "Deine Daten bleiben auf dem Gerät. Es gibt keinen Server von gridlo.app." },
+    "readOnly": { "title": "Nur Lesezugriff", "text": "gridlo.app liest nur deine Aktivität. Es postet, committet und ändert nichts." }
+  },
+  "cta": {
+    "title": "Starte deine erste Kachel.",
+    "lead": "Kostenlos für iPhone, iPad und Android."
+  },
+  "legal": {
+    "lastUpdated": "Zuletzt aktualisiert: {date}"
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "back": "Zurück zu gridlo.app"
+  },
+  "design": {
+    "heading": "Designsystem",
+    "lead": "Logo, Farben, Schrift und Komponenten von gridlo.app. Diese Seite ist aus derselben Nuxt-Ebene gebaut wie die App und zeigt daher immer, was ausgeliefert wird.",
+    "repo": "gridlo-app/design auf GitHub",
+    "logo": {
+      "title": "Logo",
+      "lead": "Ein 3×3-Ausschnitt des Kalenders in den Grüntönen von Programmieren; die hellste Kachel ist heute.",
+      "dark": "Auf dunklem Hintergrund",
+      "light": "Auf hellem Hintergrund",
+      "minTitle": "Mindestgrößen",
+      "minMark": "Zeichen: 16 px",
+      "minLogo": "Logo: 18 px",
+      "downloads": "Dateien"
+    },
+    "colors": {
+      "title": "Farben",
+      "lead": "Jede Gewohnheit hat eine Palette mit fünf Stufen: Stufe 0 ist ein leerer Tag, 1-4 wachsen mit der Aktivität. Im dunklen Modus von matt bis hell, im hellen Modus von blass bis kräftig.",
+      "palettes": "Paletten der Gewohnheiten",
+      "ui": "UI-Tokens",
+      "dark": "Dunkler Modus",
+      "light": "Heller Modus",
+      "token": "Token",
+      "palette": "Palette",
+      "level": "Stufe {level}"
+    },
+    "type": {
+      "title": "Typografie",
+      "lead": "Space Grotesk für Überschriften und Zahlen, Inter für alles andere. Beide Schriften kommen von gridlo.app.",
+      "display": "Überschriften, Zahlen · 500, 600, 700",
+      "body": "Text, Beschriftungen · 400, 500, 600",
+      "sample": "Jeder Tag ist eine Kachel"
+    },
+    "components": {
+      "title": "Komponenten",
+      "lead": "Dieselben Nuxt-UI-Komponenten und Einstellungen wie in der App.",
+      "buttons": "Buttons und Schalter",
+      "primary": "Primär",
+      "secondary": "Sekundär",
+      "ghost": "Ghost",
+      "iconOnly": "Teilen",
+      "switch": "Tab anzeigen",
+      "tiles": "Heatmap-Kacheln",
+      "tilesText": "Stufen 0-4 einer Palette. Kacheln sind quadratisch mit 22 % Eckenradius.",
+      "card": "Gewohnheitskarte",
+      "cardCount": "{count} Beiträge"
+    }
+  }
+}

@@ -2,7 +2,11 @@ const SITE_URL = 'https://gridlo.app'
 const PAGES = ['/', '/privacy', '/support', '/design']
 const LOCALES = [
   { code: 'en', language: 'en-US', prefix: '' },
-  { code: 'pl', language: 'pl-PL', prefix: '/pl' }
+  { code: 'pl', language: 'pl-PL', prefix: '/pl' },
+  { code: 'de', language: 'de-DE', prefix: '/de' },
+  { code: 'es', language: 'es-ES', prefix: '/es' },
+  { code: 'fr', language: 'fr-FR', prefix: '/fr' },
+  { code: 'ja', language: 'ja-JP', prefix: '/ja' }
 ]
 
 const url = (prefix: string, page: string) => `${SITE_URL}${prefix}${page === '/' ? '' : page}`
