@@ -21,10 +21,10 @@ const promises = [
     <SiteHeader home />
 
     <main>
-      <section class="mx-auto flex max-w-280 flex-col items-center gap-12 px-5 pt-10 pb-16 lg:flex-row lg:justify-between lg:gap-16 lg:pt-18 lg:pb-28">
+      <section class="mx-auto flex max-w-280 flex-col items-center gap-12 px-5 pt-10 pb-16 lg:flex-row lg:justify-between lg:gap-10 xl:gap-16 lg:pt-18 lg:pb-28">
         <div class="flex max-w-150 flex-col gap-5 lg:gap-7">
           <StoreStatus />
-          <h1 class="font-display text-[44px] leading-[1.02] font-bold tracking-[-0.03em] sm:text-6xl lg:text-[76px]">
+          <h1 class="font-display text-[44px] leading-[1.02] font-bold tracking-[-0.03em] sm:text-6xl lg:text-[64px] xl:text-[76px]">
             {{ t('hero.title1') }}<br>{{ t('hero.title2') }}<br>
             <span class="text-(--pal-green-4)">{{ t('hero.title3') }}<br>{{ t('hero.title4') }}</span>
           </h1>

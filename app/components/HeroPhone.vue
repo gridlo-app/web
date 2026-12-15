@@ -15,12 +15,12 @@ const { t, locale } = useI18n()
       >
     </div>
 
-    <div class="absolute animate-[float_6s_ease-in-out_infinite] motion-reduce:animate-none top-17.5 -left-6 flex flex-col gap-0.5 rounded-2xl border border-white/8 bg-panel/80 px-4 py-3 shadow-[0_16px_40px_rgb(0_0_0/0.45)] backdrop-blur-md sm:-left-29.5">
+    <div class="absolute animate-[float_6s_ease-in-out_infinite] motion-reduce:animate-none top-17.5 -left-6 flex flex-col gap-0.5 rounded-2xl border border-white/8 bg-panel/80 px-4 py-3 shadow-[0_16px_40px_rgb(0_0_0/0.45)] backdrop-blur-md sm:right-[calc(100%-1rem)] sm:left-auto">
       <span class="text-xs text-fg-muted">{{ t('hero.longestStreak') }}</span>
       <span class="font-display text-2xl font-bold text-(--pal-green-4)">{{ t('hero.longestStreakValue') }}</span>
     </div>
 
-    <div class="absolute animate-[float_6s_ease-in-out_-3s_infinite] motion-reduce:animate-none top-[78%] -right-6 flex items-center gap-2.5 rounded-2xl border border-white/8 bg-panel/80 px-4 py-3 shadow-[0_16px_40px_rgb(0_0_0/0.45)] backdrop-blur-md sm:-right-30">
+    <div class="absolute animate-[float_6s_ease-in-out_-3s_infinite] motion-reduce:animate-none top-[78%] -right-6 flex items-center gap-2.5 rounded-2xl border border-white/8 bg-panel/80 px-4 py-3 shadow-[0_16px_40px_rgb(0_0_0/0.45)] backdrop-blur-md sm:-right-30 lg:-right-10 xl:-right-30">
       <HeatmapTiles
         :levels="STEPS_WEEK"
         palette="blue"
