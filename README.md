@@ -26,7 +26,7 @@ pnpm generate          # static site in .output/public
 | `i18n/locales/`          | Landing page texts, one file per language                                |
 | `content/<locale>/*.md`  | Privacy policy and support pages; update `updated:` on every change      |
 | `app/utils/samples.ts`   | Fixed sample tiles of the tracker cards                                  |
-| `public/images/`         | Phone screen in the hero and the share card (EN, PL; others use EN)      |
+| `public/images/`         | Phone screen in the hero and the share card (EN, PL, DE, ES, FR, JA)     |
 | `public/og.png`          | Link preview image (1200×630, English, for every language)               |
 | `public/badges/`         | Official store badges: `app-store-<locale>.svg`, `google-play-<locale>.png` (EN, PL; others use EN) |
 
