@@ -6,14 +6,14 @@ const { stores } = useAppConfig()
 const badges = computed(() => [
   stores.ios && {
     href: stores.ios,
-    src: `/badges/app-store-${assetLocale(locale.value)}.svg`,
+    src: `/badges/app-store-${badgeLocale(locale.value)}.svg`,
     alt: t('stores.appStore'),
     width: 120,
     height: 40
   },
   stores.android && {
     href: stores.android,
-    src: `/badges/google-play-${assetLocale(locale.value)}.png`,
+    src: `/badges/google-play-${badgeLocale(locale.value)}.png`,
     alt: t('stores.googlePlay'),
     width: 646,
     height: 250
