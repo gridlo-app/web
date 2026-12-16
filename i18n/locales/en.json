@@ -22,7 +22,10 @@
     "download": "Download",
     "language": "Language",
     "design": "Design",
-    "homeLink": "gridlo.app home"
+    "homeLink": "gridlo.app home",
+    "linkedin": "gridlo.app on LinkedIn",
+    "instagram": "gridlo.app on Instagram",
+    "github": "gridlo.app on GitHub"
   },
   "stores": {
     "comingSoon": "Coming soon on iOS and Android",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "Start your first tile.",
-    "lead": "Free on iPhone, iPad and Android."
+    "lead": "Free on iPhone and iPad."
   },
   "legal": {
     "lastUpdated": "Last updated: {date}"

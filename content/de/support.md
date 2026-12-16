@@ -11,6 +11,8 @@ subtitle: gridlo.app für iPhone, iPad und Android
 
 E-Mail an [support@gridlo.app](mailto:support@gridlo.app). Wir antworten meist innerhalb weniger Tage. Gib bitte dein Telefonmodell und die Systemversion an (z. B. iPhone 15, iOS 18.2).
 
+Du hast eine Idee oder eine Frage? [Diskutiere mit auf GitHub](https://github.com/orgs/gridlo-app/discussions).
+
 ## Code-Konten verbinden
 
 - **GitHub**: Tippe auf Verbinden, öffne den Link und gib den Code ein, den die App anzeigt.

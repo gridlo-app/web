@@ -22,7 +22,10 @@
     "download": "Télécharger",
     "language": "Langue",
     "design": "Design",
-    "homeLink": "Accueil de gridlo.app"
+    "homeLink": "Accueil de gridlo.app",
+    "linkedin": "gridlo.app sur LinkedIn",
+    "instagram": "gridlo.app sur Instagram",
+    "github": "gridlo.app sur GitHub"
   },
   "stores": {
     "comingSoon": "Bientôt sur iOS et Android",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "Remplis ta première case.",
-    "lead": "Gratuit sur iPhone, iPad et Android."
+    "lead": "Gratuit sur iPhone et iPad."
   },
   "legal": {
     "lastUpdated": "Dernière mise à jour : {date}"

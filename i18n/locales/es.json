@@ -22,7 +22,10 @@
     "download": "Descargar",
     "language": "Idioma",
     "design": "Diseño",
-    "homeLink": "Inicio de gridlo.app"
+    "homeLink": "Inicio de gridlo.app",
+    "linkedin": "gridlo.app en LinkedIn",
+    "instagram": "gridlo.app en Instagram",
+    "github": "gridlo.app en GitHub"
   },
   "stores": {
     "comingSoon": "Muy pronto en iOS y Android",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "Empieza tu primera casilla.",
-    "lead": "Gratis en iPhone, iPad y Android."
+    "lead": "Gratis en iPhone y iPad."
   },
   "legal": {
     "lastUpdated": "Última actualización: {date}"

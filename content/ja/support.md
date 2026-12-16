@@ -11,6 +11,8 @@ subtitle: iPhone、iPad、Android向けgridlo.app
 
 [support@gridlo.app](mailto:support@gridlo.app)までメールでどうぞ。通常は数日以内に返信します。スマートフォンの機種とOSのバージョン（例：iPhone 15、iOS 18.2）をお書き添えください。
 
+アイデアや質問はありますか？[GitHubのディスカッション](https://github.com/orgs/gridlo-app/discussions)にもぜひご参加ください。
+
 ## コードのアカウントを接続する
 
 - **GitHub**：「接続」をタップし、リンクを開いて、アプリに表示されたコードを入力します。
