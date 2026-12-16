@@ -22,7 +22,10 @@
     "download": "Laden",
     "language": "Sprache",
     "design": "Design",
-    "homeLink": "Startseite von gridlo.app"
+    "homeLink": "Startseite von gridlo.app",
+    "linkedin": "gridlo.app auf LinkedIn",
+    "instagram": "gridlo.app auf Instagram",
+    "github": "gridlo.app auf GitHub"
   },
   "stores": {
     "comingSoon": "Bald für iOS und Android",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "Starte deine erste Kachel.",
-    "lead": "Kostenlos für iPhone, iPad und Android."
+    "lead": "Kostenlos für iPhone und iPad."
   },
   "legal": {
     "lastUpdated": "Zuletzt aktualisiert: {date}"

@@ -22,7 +22,10 @@
     "download": "Pobierz",
     "language": "Język",
     "design": "Design",
-    "homeLink": "Strona główna gridlo.app"
+    "homeLink": "Strona główna gridlo.app",
+    "linkedin": "gridlo.app na LinkedInie",
+    "instagram": "gridlo.app na Instagramie",
+    "github": "gridlo.app na GitHubie"
   },
   "stores": {
     "comingSoon": "Wkrótce na iOS i Androida",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "Zacznij od pierwszego kafelka.",
-    "lead": "Za darmo na iPhone'a, iPada i Androida."
+    "lead": "Za darmo na iPhone'a i iPada."
   },
   "legal": {
     "lastUpdated": "Ostatnia aktualizacja: {date}"

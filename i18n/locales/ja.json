@@ -22,7 +22,10 @@
     "download": "ダウンロード",
     "language": "言語",
     "design": "デザイン",
-    "homeLink": "gridlo.appのホーム"
+    "homeLink": "gridlo.appのホーム",
+    "linkedin": "LinkedInのgridlo.app",
+    "instagram": "Instagramのgridlo.app",
+    "github": "GitHubのgridlo.app"
   },
   "stores": {
     "comingSoon": "iOSとAndroidで近日公開",
@@ -74,7 +77,7 @@
   },
   "cta": {
     "title": "最初の1マスを始めよう。",
-    "lead": "iPhone、iPad、Androidで無料。"
+    "lead": "iPhone、iPadで無料。"
   },
   "legal": {
     "lastUpdated": "最終更新日：{date}"
